@@ -1,0 +1,6 @@
+body{background:#000;margin:0;height:100vh;display:flex;justify-content:center;align-items:center;font-family:Arial;color:#0f0;}
+.box{text-align:center;padding:20px;border:1px solid #0f0;border-radius:12px;}
+.earth{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#0f0,#010);animation:spin 5s linear infinite;margin:auto;box-shadow:0 0 30px #0f0;}
+@keyframes spin{to{transform:rotate(360deg);}}
+#num{font-size:72px;margin-top:10px;}
+#timer{font-size:22px;}
